@@ -46,6 +46,10 @@ public class UserController {
             return ResponseEntity.notFound().build();
         }
     }
+    @GetMapping("/health")
+    public ResponseEntity<?> health() {
+        return ResponseEntity.ok(Map.of("status", "UP"));
+    }
 
     @GetMapping
     public ResponseEntity<UserResponseDTO> getUserByEmail(@RequestParam String email) {
