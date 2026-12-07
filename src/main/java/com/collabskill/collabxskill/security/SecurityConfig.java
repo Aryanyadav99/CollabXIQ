@@ -46,6 +46,8 @@ public class SecurityConfig {
                                 "/v3/api-docs/**",
                                 "/swagger-ui/**",
                                 "/swagger-ui.html",
+                                "/health",
+                                "/api/users/health",
                                 "/index.html",
                                 "/csrf-token")
                         .permitAll()
